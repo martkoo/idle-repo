@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="plugin.video.idle" name="Idle" version="0.8.2" provider-name="Martin">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" start="login"/>
+    <extension point="xbmc.addon.metadata"><path>plugin.video.idle-0.8.2.zip</path>
+        <summary lang="sk_SK">Idle</summary>
+        <summary lang="en_GB">Idle</summary>
+        <description lang="sk_SK">Súkromný doplnok pre jednu domácnosť.</description>
+        <description lang="en_GB">Private add-on for a single household.</description>
+        <platform>all</platform>
+        <license>Private</license>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+        <news>0.8.2 - príprava na automatické aktualizácie
+0.8.1 - prvé spustenie bez prihlásenia: výber skočí na Nastavenia, po vyplnení sa rad načíta sám
+0.8.0 - nový vzhľad, živé hodiny, oprava pádu Kodi pri zatváraní Idle</news>
+    </extension>
+</addon>
+
+<addon id="repository.idle" name="Idle repozitár" version="1.0.0" provider-name="martkoo">
+    <requires><import addon="xbmc.addon" version="12.0.0"/></requires>
+    <extension point="xbmc.addon.repository">
+        <dir>
+            <info>https://raw.githubusercontent.com/martkoo/idle-repo/main/addons.xml</info>
+            <checksum verify="sha256">https://raw.githubusercontent.com/martkoo/idle-repo/main/addons.txt</checksum>
+            <datadir>https://raw.githubusercontent.com/martkoo/idle-repo/main</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata"><path>repository.idle-1.0.0.zip</path>
+        <summary lang="sk_SK">Aktualizácie pre Idle</summary>
+        <summary lang="en_GB">Updates for Idle</summary>
+        <description lang="sk_SK">Súkromný repozitár, z ktorého sa aktualizuje Idle.</description>
+        <description lang="en_GB">Private repository that keeps Idle up to date.</description>
+        <platform>all</platform>
+        <assets><icon>icon.png</icon></assets>
+    </extension>
+</addon>
+
+</addons>
